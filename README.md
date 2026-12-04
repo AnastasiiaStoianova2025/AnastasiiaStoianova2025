@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I am Anastasiia Stoianova
 
-<!--
-**AnastasiiaStoianova2025/AnastasiiaStoianova2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and product owner of [Celpful](https://celpful.com), a live CELPIP preparation platform I designed and built end to end: a timed exam simulator, AI scoring of written and spoken answers, and an AI coach, used across 22,800+ practice answers and localized into 7 languages.
 
-Here are some ideas to get you started:
+Computer Programming graduate, George Brown College (Toronto). Coursework projects in Python, Java, C# (ASP.NET Core MVC), PHP/MySQL and full-stack web development, with a full software quality assurance course (test plans, defect lifecycle, root cause analysis) and Agile delivery applied in a capstone project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and running: Celpful (Astro, React, PHP, REST API integrations)
+- Coursework: Python, Java, C#, SQL/MySQL, JavaScript, Linux
+- Also: instructional design, product ownership, bilingual EN/FR
+- Team project: Lost and Found, a campus lost-and-found web app built with classmates (React, Node.js, REST API, PostgreSQL, Playwright, Docker)
+- Portfolio: [anastasiiastoianova2025.github.io/portfolio](https://anastasiiastoianova2025.github.io/portfolio/)
+
+The Celpful codebase is private (commercial product); this profile holds my college projects and labs.
