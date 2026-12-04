@@ -8,6 +8,6 @@ Computer Programming graduate, George Brown College (Toronto). Coursework projec
 - Coursework: Python, Java, C#, SQL/MySQL, JavaScript, Linux
 - Also: instructional design, product ownership, bilingual EN/FR
 - Team project: Lost and Found, a campus lost-and-found web app built with classmates (React, Node.js, REST API, PostgreSQL, Playwright, Docker)
-- Portfolio: [anastasiiastoianova2025.github.io/portfolio](https://anastasiiastoianova2025.github.io/portfolio/)
+- Also built and run by me: [englishstoianova.ca](https://englishstoianova.ca), my multilingual teaching site (Astro, React, Stripe payments, podcast hosting)
 
 The Celpful codebase is private (commercial product); this profile holds my college projects and labs.
